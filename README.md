@@ -1,8 +1,8 @@
 # Hello. I am Etienne 👋
 
 ## About Me
-24-year-old French developer finishing my Master's in Intelligent Systems and Applications.
-Looking for my first full-time role.
+24-year-old French software engineer with a Master's in Intelligent Systems and Applications.
+Currently working as an Assistant Software Engineer.
 
 I love building things from scratch and understanding what's under the hood.
 Currently: writing a VPN in Rust and making a YouTube channel about it.
@@ -32,11 +32,9 @@ A VPN built from scratch in Rust. No OpenVPN, no WireGuard wrapper, just raw cry
 > Repo + video dropping soon
 
 ### 🌐 My Portfolio
-Personal portfolio — built with Nuxt.js
-Link :
-https://etienne-p-blog.vercel.app/
-Repo : 
-https://github.com/Tienux/personal-blog
+Personal portfolio built with Nuxt.js.
+- 🔗 [Live site](https://etienne-p-blog.vercel.app/)
+- 💻 [Source code](https://github.com/Tienux/personal-blog)
 
 ## YouTube
 A channel where I make what I like (related to Tech most often 😎)
